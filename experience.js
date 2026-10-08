@@ -126,7 +126,7 @@
       link.innerHTML='<img src="images/monu-landscape.png" alt="MONU planner website hero, with promotional buttons removed" loading="lazy">';
     }else{
       const shot=document.createElement('img');
-      shot.src='images/'+(card.classList.contains('ai-chat-project')?'chat-landscape.png':card.classList.contains('merchant-dashboard-project')?'inventory-engine-landscape.png':'memoria-real.png');
+      shot.src='images/'+(card.classList.contains('ai-chat-project')?'chat-landscape.png':card.classList.contains('merchant-dashboard-project')?'inventory-engine-preview-20261008.png':'memoria-real.png');
       shot.alt=`Actual ${name} interface`;
       shot.loading='lazy';
       link.replaceChildren(shot);
