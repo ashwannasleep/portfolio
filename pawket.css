@@ -1,0 +1,13 @@
+/* Pawket featured product */
+.pawket-launch{scroll-margin-top:90px;margin-bottom:40px}
+.pawket-status{display:inline-flex;align-items:center;gap:10px;font-size:13px;color:var(--text-secondary);padding:7px 18px 7px 8px;border:1px solid var(--border-color);border-radius:25px}
+.pawket-status img{border-radius:6px}
+.pawket-rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 24px;margin:0 -4px;scrollbar-width:thin}
+.pawket-rail figure{flex:0 0 clamp(190px,22vw,250px);scroll-snap-align:start;margin:0}
+.pawket-rail img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--border-color);box-shadow:0 25px 50px -36px #26302180}
+.pawket-rail figcaption{font-size:11px;color:var(--text-secondary);margin-top:12px}
+.pawket-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin:50px 0 10px}
+.pawket-points h4{font-size:21px;line-height:1.2;font-weight:500;letter-spacing:-.04em;margin-bottom:12px}
+.pawket-points p{font-size:12px;line-height:1.8;color:var(--text-secondary)}
+.pawket-launch .echo-origin{margin-bottom:120px}
+@media(max-width:767px){.pawket-rail figure{flex-basis:62%}.pawket-points{grid-template-columns:1fr;gap:28px;margin-top:30px}.pawket-launch .echo-origin{margin-bottom:70px}}

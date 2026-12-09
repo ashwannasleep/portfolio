@@ -105,15 +105,16 @@
   dialog?.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
 
   // One-time, staggered headline reveal; content stays visible without JS.
-  const findingHeadline = document.querySelector('.finding-headline');
-  if (findingHeadline && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const headlineObserver = new IntersectionObserver(entries => {
-      if (entries.some(entry => entry.isIntersecting)) {
-        findingHeadline.classList.add('is-revealing');
-        headlineObserver.disconnect();
-      }
-    }, { threshold: 0.35 });
-    headlineObserver.observe(findingHeadline);
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.finding-headline').forEach(findingHeadline => {
+      const headlineObserver = new IntersectionObserver(entries => {
+        if (entries.some(entry => entry.isIntersecting)) {
+          findingHeadline.classList.add('is-revealing');
+          headlineObserver.disconnect();
+        }
+      }, { threshold: 0.35 });
+      headlineObserver.observe(findingHeadline);
+    });
   }
 
   // Actual product screenshots, including the current local development builds.

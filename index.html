@@ -11,7 +11,8 @@
     <link rel="stylesheet" href="refined.css">
     <link rel="stylesheet" href="experience.css?v=campaign-fix-1">
     <link rel="stylesheet" href="showcase.css?v=dark-avatar-1">
-    <script src="experience.js?v=20261008-1" defer></script>
+    <link rel="stylesheet" href="pawket.css?v=1">
+    <script src="experience.js?v=20261209-1" defer></script>
     <script src="name-typing.js?v=20260929-1" defer></script>
     <script src="motion.js" defer></script>
     <link rel="icon" type="image/png" href="images/favicon.png">
@@ -93,9 +94,33 @@
     <section id="work" class="work">
         <div class="container">
             <div class="work-intro"><span class="eyebrow">Selected work / 2026</span><h2 class="section-title">Small details. Real-world purpose.</h2><p>Products I build, ship, and keep improving.</p></div>
+            <article id="pawket" class="pawket-launch">
+              <div class="launch-intro">
+                <span class="eyebrow">Featured product · Pawket for iPhone</span>
+                <h3 class="finding-headline"><span>Your money,</span> <span>finally calm.</span></h3>
+                <p>Bills, budgets, banks and net worth in one friendly app.</p>
+                <!-- LAUNCH DAY: replace this span with
+                     <a href="https://apps.apple.com/app/idXXXXXXXXXX" target="_blank" rel="noopener noreferrer" class="launch-visit">Download on the App Store ↗</a> -->
+                <span class="pawket-status"><img src="images/pawket/icon.png" alt="" width="22" height="22">Coming soon to the App Store</span>
+              </div>
+              <div class="pawket-rail" tabindex="0" aria-label="Pawket App Store screenshots">
+                <figure><img src="images/pawket/1-hero.jpg" alt="Pawket home screen showing what is still due this month and upcoming bills" loading="lazy" width="640" height="1390"><figcaption>See what's due before it's due</figcaption></figure>
+                <figure><img src="images/pawket/2-bills.jpg" alt="Bills screen with a reminder notification and monthly fixed costs by category" loading="lazy" width="640" height="1390"><figcaption>Reminders before every bill</figcaption></figure>
+                <figure><img src="images/pawket/3-budget.jpg" alt="Budget screen showing spending by category" loading="lazy" width="640" height="1390"><figcaption>Budgets that warn you early</figcaption></figure>
+                <figure><img src="images/pawket/4-ask.jpg" alt="Ask Pawket answering a spending question in plain words" loading="lazy" width="640" height="1390"><figcaption>Ask about your money in plain words</figcaption></figure>
+                <figure><img src="images/pawket/5-subscriptions.jpg" alt="Subscriptions found from linked bank transactions" loading="lazy" width="640" height="1390"><figcaption>Find forgotten subscriptions</figcaption></figure>
+                <figure><img src="images/pawket/7-privacy.jpg" alt="Privacy screen explaining data stays on device and in iCloud" loading="lazy" width="640" height="1390"><figcaption>Private by design</figcaption></figure>
+              </div>
+              <div class="pawket-points">
+                <div><span class="note-index">01</span><h4>No more late fees.</h4><p>Scan a paper bill or PDF and Pawket reads the payee, amount, due date and late fee. Bills with penalties go to the top, with an extra early reminder.</p></div>
+                <div><span class="note-index">02</span><h4>AI that stays on your phone.</h4><p>Ask Pawket runs on-device with Apple Intelligence, so questions like “How much did I spend on food last month?” never leave the iPhone.</p></div>
+                <div><span class="note-index">03</span><h4>Your data, your iCloud.</h4><p>No account needed for the basics. Data syncs through your own iCloud, bank links go through Plaid, and there are no ads or tracking.</p></div>
+              </div>
+              <div class="echo-origin"><span>How it's built</span><p>Designed and built solo in SwiftUI. Bank linking through Plaid with a small Cloudflare Workers backend, iCloud sync and household sharing, a home-screen widget, on-device AI, and a free core app with an optional Plus subscription.</p></div>
+            </article>
             <article id="houston-echo" class="echo-launch">
               <div class="launch-intro">
-                <span class="eyebrow">Featured product · Houston Echo</span>
+                <span class="eyebrow">Web platform · Houston Echo</span>
                 <h3 class="finding-headline"><span>Less digging.</span> <span>More finding.</span></h3>
                 <p>Useful local advice shouldn’t disappear in a WeChat thread.</p>
                 <a href="https://houstonecho24.io" target="_blank" rel="noopener noreferrer" class="launch-visit">Visit Houston Echo ↗</a>
