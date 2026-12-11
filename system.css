@@ -84,8 +84,6 @@ footer p{font-size:var(--fs-small)}
 #work,#writing,#about,#music,section.certifications,.personal-interests-section,#contact{padding:var(--section-y) 0!important;border-top:1px solid var(--border-color);margin:0!important}
 .certifications-section{padding:0!important}
 .row2>h2,.row2>.section-title,.row2 .section-title,.music-caption h2,.life-heading h2{margin:0!important;text-align:left!important;line-height:1.12}
-.hero{min-height:0!important;padding-top:140px!important;padding-bottom:88px!important}
-@media(max-width:767px){.hero{padding-top:104px!important;padding-bottom:56px!important}}
 
 /* Work */
 .work-intro,.work-title{margin-bottom:56px!important}
