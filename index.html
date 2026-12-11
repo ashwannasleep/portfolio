@@ -12,8 +12,8 @@
     <link rel="stylesheet" href="experience.css?v=campaign-fix-1">
     <link rel="stylesheet" href="showcase.css?v=hero-grid-2">
     <link rel="stylesheet" href="pawket.css?v=5">
-    <link rel="stylesheet" href="system.css?v=6">
-    <script src="experience.js?v=20261210-3" defer></script>
+    <link rel="stylesheet" href="system.css?v=10">
+    <script src="experience.js?v=20261211-2" defer></script>
     <script src="name-typing.js?v=20260929-1" defer></script>
     <script src="motion.js" defer></script>
     <link rel="icon" type="image/png" href="images/favicon.png">
@@ -76,13 +76,15 @@
     <!-- Featured Work Section -->
     <section id="work" class="work">
         <div class="container">
-            <div class="work-intro"><h2 class="section-title">Work</h2></div>
+            <div class="row2 work-title"><h2 class="section-title">Work</h2></div>
             <article id="pawket" class="pawket-launch">
+              <div class="row2 launch-row">
+              <ul class="project-meta"><li class="meta-index">01</li><li>iOS app</li><li>Designed and built solo</li><li>2026</li></ul>
               <div class="launch-intro">
-                <span class="eyebrow">iOS app · Designed and built solo · 2026</span>
                 <h3 class="finding-headline"><span>Pawket</span></h3>
                 <p>A personal finance app for bills, budgets, bank accounts and net worth.</p>
                 <a href="https://apps.apple.com/us/app/pawket/id6843781622" target="_blank" rel="noopener noreferrer" class="launch-visit">View on the App Store ↗</a>
+              </div>
               </div>
               <div class="pawket-rail" tabindex="0" aria-label="Pawket app screens">
                 <figure><img src="images/pawket/1-hero.jpg" alt="Pawket home screen showing what is still due this month and upcoming bills" loading="lazy" width="640" height="867"><figcaption>Home: what's still due this month</figcaption></figure>
@@ -91,37 +93,42 @@
                 <figure><img src="images/pawket/4-ask.jpg" alt="Ask Pawket answering a spending question" loading="lazy" width="640" height="968"><figcaption>Ask Pawket, the on-device assistant</figcaption></figure>
                 <figure><img src="images/pawket/5-subscriptions.jpg" alt="Subscriptions detected from linked bank transactions" loading="lazy" width="640" height="968"><figcaption>Subscriptions found in bank transactions</figcaption></figure>
               </div>
-              <div class="pawket-points">
-                <div><span class="note-index">01</span><h4>Bank tokens stay on the server.</h4><p>Plaid access tokens are encrypted with AES-256-GCM in a Cloudflare Worker and tied to each account. The app only ever holds an item ID.</p></div>
-                <div><span class="note-index">02</span><h4>Bills are read on the phone.</h4><p>Vision pulls the text off a scanned bill or PDF, and Apple's on-device Foundation Models turn it into payee, amount, due date and late fee. Phones without Apple Intelligence fall back to a rule-based parser.</p></div>
-                <div><span class="note-index">03</span><h4>Subscriptions are found, not typed in.</h4><p>Transactions are grouped by normalized merchant name, then checked for a stable amount (within 15%) on a monthly or yearly cycle.</p></div>
+              <div class="spec-rows">
+                <div class="row2"><h4>Bank tokens stay on the server.</h4><p>Plaid access tokens are encrypted with AES-256-GCM in a Cloudflare Worker and tied to each account. The app only ever holds an item ID.</p></div>
+                <div class="row2"><h4>Bills are read on the phone.</h4><p>Vision pulls the text off a scanned bill or PDF, and Apple's on-device Foundation Models turn it into payee, amount, due date and late fee. Phones without Apple Intelligence fall back to a rule-based parser.</p></div>
+                <div class="row2"><h4>Subscriptions are found, not typed in.</h4><p>Transactions are grouped by normalized merchant name, then checked for a stable amount (within 15%) on a monthly or yearly cycle.</p></div>
+                <div class="row2"><h4>How it's built</h4><p>Swift and SwiftUI with SwiftData and CloudKit sync, a TypeScript backend on Cloudflare Workers, Plaid for bank linking, and Apple's Foundation Models for on-device AI.</p></div>
               </div>
-              <div class="echo-origin"><span>How it's built</span><p>Swift and SwiftUI with SwiftData and CloudKit sync, a TypeScript backend on Cloudflare Workers, Plaid for bank linking, and Apple's Foundation Models for on-device AI.</p></div>
             </article>
             <article id="houston-echo" class="echo-launch">
+              <div class="row2 launch-row">
+              <ul class="project-meta"><li class="meta-index">02</li><li>Web platform</li><li>Designed and built solo</li><li>2026</li></ul>
               <div class="launch-intro">
-                <span class="eyebrow">Web platform · Designed and built solo · 2026</span>
                 <h3 class="finding-headline"><span>Houston Echo</span></h3>
                 <p>A community platform where Houston’s Chinese-speaking residents share local information, organized by neighborhood and topic.</p>
                 <a href="https://houstonecho24.io" target="_blank" rel="noopener noreferrer" class="launch-visit">Visit houstonecho24.io ↗</a>
               </div>
+              </div>
               <div class="echo-story">
-                <div class="echo-sticky">
-                  <div class="story-heading"><span class="eyebrow">Houston Echo / Product walkthrough</span><span class="story-count">01 / 03</span></div>
-                  <div class="story-stage">
+                <div class="echo-sticky row2">
+                  <div class="story-side">
+                    <div class="story-steps" aria-label="Product walkthrough"><button type="button" class="active" data-step="0" aria-label="Show centralized information" aria-pressed="true">01 <span>Gather</span></button><button type="button" data-step="1" aria-label="Show local discovery" aria-pressed="false">02 <span>Find</span></button><button type="button" data-step="2" aria-label="Show community safety context" aria-pressed="false">03 <span>Build trust</span></button></div>
+                    <div class="story-note"><span class="note-index">01</span><h4>One searchable feed</h4><p>Local posts that used to be scattered across WeChat groups and RedNote, in one place.</p></div>
+                    <span class="scroll-cue">Real site capture · Authors hidden</span>
+                  </div>
                     <div class="story-browser">
                       <div class="window-chrome"><span>● ● ●</span><span>houstonecho24.io</span><span>↗</span></div>
                       <div class="snapshot-viewport">
                         <iframe src="images/echo-snapshot.html?v=20260929" title="Selected public Houston Echo posts, authors anonymized" tabindex="-1" inert aria-hidden="true" sandbox="allow-same-origin" loading="lazy"></iframe>
                       </div>
                     </div>
-                    <div class="story-note"><span class="note-index">01</span><h4>One searchable feed</h4><p>Local posts that used to be scattered across WeChat groups and RedNote, in one place.</p></div>
-                  </div>
-                  <div class="story-controls"><div class="story-steps" aria-label="Product walkthrough"><button type="button" class="active" data-step="0" aria-label="Show centralized information" aria-pressed="true">01 <span>Gather</span></button><button type="button" data-step="1" aria-label="Show local discovery" aria-pressed="false">02 <span>Find</span></button><button type="button" data-step="2" aria-label="Show community safety context" aria-pressed="false">03 <span>Build trust</span></button></div><span class="scroll-cue">Real site capture · Authors hidden</span></div>
                 </div>
               </div>
-              <div class="echo-origin"><span>Why I built it</span><p>WeChat groups and RedNote were full of local information—but it was scattered, repetitive, and mixed with scams. I built Houston Echo to make useful posts easier to find again: one searchable place, organized by neighborhood and topic, with clearer community rules.</p><a href="https://houstonecho24.io/community-guidelines" target="_blank" rel="noopener noreferrer">See the community rules ↗</a></div>
+              <div class="spec-rows">
+                <div class="row2"><h4>Why I built it</h4><div><p>WeChat groups and RedNote were full of local information—but it was scattered, repetitive, and mixed with scams. I built Houston Echo to make useful posts easier to find again: one searchable place, organized by neighborhood and topic, with clearer community rules.</p><a href="https://houstonecho24.io/community-guidelines" target="_blank" rel="noopener noreferrer">See the community rules ↗</a></div></div>
+              </div>
             </article>
+            <div class="row2 more-work" id="other-projects">
             <h3 class="more-work-heading">Other projects</h3>
 
             <!-- Projects Grid -->
@@ -303,17 +310,23 @@
                     </div>
                 </div>
             </div>
+            </div>
         </div>
     </section>
 
-    <!-- Engineering Focus Section -->
-    <section id="focus" class="compact-lab"><div class="container"><span class="eyebrow">Stacks</span><div class="lab-links"><span>SwiftUI + AWS Amplify</span><a href="projects/apple-music-worker.html">Cloudflare + ES256 JWT ↗</a><span>React + Go</span></div></div></section>
-    <section id="writing" class="compact-writing"><div class="container"><span class="eyebrow">Writing</span><a href="llm_learning_guide.html"><strong>LLM learning notes</strong><span>Interactive notes on context, retrieval, structured outputs, agents, and evaluation.</span><b aria-hidden="true">↗</b></a></div></section>
+    <section id="writing" class="writing-section"><div class="container row2">
+      <h2 class="section-title">Writing</h2>
+      <div class="writing-list">
+        <a href="llm_learning_guide.html"><strong>LLM learning notes</strong><span>Interactive notes on context, retrieval, structured outputs, agents, and evaluation.</span><b aria-hidden="true">↗</b></a>
+        <a href="projects/apple-music-worker.html"><strong>Apple Music Edge API</strong><span>A Cloudflare Worker that signs ES256 JWTs with the Web Crypto API, keeping the Apple developer key off the client.</span><b aria-hidden="true">↗</b></a>
+      </div>
+    </div></section>
 <!-- About Section -->
 <section id="about" class="about">
   <div class="container">
-    <div class="about-content">
+    <div class="about-content row2">
       <h2 class="section-title">About</h2>
+      <div class="about-body">
       <div class="about-text">
         <p>I'm a software engineer who takes products from design through to deployment.</p>
 
@@ -326,18 +339,19 @@
       <div class="location-info">
         <p>Based in Houston. Open to local and remote opportunities.</p>
       </div>
+      </div>
     </div>
   </div>
 </section>
 
-    <section class="music-section" id="music"><div class="container music-desk">
+    <section class="music-section" id="music"><div class="container music-desk row2">
       <div class="music-caption"><h2>Music</h2><a href="https://music.apple.com/us/playlist/pl.u-8aAVZ6qho0lEWVJ" target="_blank" rel="noopener noreferrer">Open the full playlist ↗</a></div>
       <div class="listening-player"><div class="now-playing"><img id="record-art" src="images/fuji.jpg" alt="Playlist artwork"><div><span class="eyebrow">Ashwannamusic</span><h3 id="playing-name">Pick a track.</h3><p id="playing-artist">Short previews, full concentration.</p></div><button id="music-toggle" type="button" aria-label="Play preview" disabled>▶</button></div><div class="music-scrub"><span id="music-time">0:00</span><input id="music-seek" type="range" min="0" max="100" value="0" aria-label="Seek within preview" disabled><span id="music-duration">0:30</span></div><p id="music-status" role="status">Loading Ashley’s playlist…</p><div id="listening-tracks"></div><button id="music-retry" hidden type="button">Try again</button><audio id="preview-audio" preload="none"></audio></div>
     </div></section>
     <!-- Certifications Section -->
     <section class="certifications">
         <div class="container">
-            <div class="certifications-section">
+            <div class="certifications-section row2">
                 <h2 class="section-title">Certifications</h2>
                 <div class="certifications-grid">
                     <div class="cert-card">
@@ -385,12 +399,13 @@
         </div>
     </section>
 
-    <section class="personal-interests-section"><div class="container"><div class="life-heading"><div><h2>My dogs</h2></div><div class="photo-controls"><button type="button" id="photos-prev" aria-label="Previous photo">←</button><button type="button" id="photos-next" aria-label="Next photo">→</button></div></div><div class="photo-rail" tabindex="0" aria-label="Dog photos. Swipe or use arrow keys to explore."><button type="button" class="photo-tile" data-photo="1" aria-label="Enlarge dog photo 1"><img src="images/Dog1.jpg" alt="A moment with Ashley’s dogs, photo 1" loading="lazy"><span>01 / At home</span></button><button type="button" class="photo-tile" data-photo="2" aria-label="Enlarge dog photo 2"><img src="images/Dog2.jpg" alt="A moment with Ashley’s dogs, photo 2" loading="lazy"><span>02 / At home</span></button><button type="button" class="photo-tile" data-photo="3" aria-label="Enlarge dog photo 3"><img src="images/Dog3.jpg" alt="A moment with Ashley’s dogs, photo 3" loading="lazy"><span>03 / At home</span></button><button type="button" class="photo-tile" data-photo="4" aria-label="Enlarge dog photo 4"><img src="images/Dog4.jpg" alt="A moment with Ashley’s dogs, photo 4" loading="lazy"><span>04 / At home</span></button><button type="button" class="photo-tile" data-photo="5" aria-label="Enlarge dog photo 5"><img src="images/Dog5.jpg" alt="A moment with Ashley’s dogs, photo 5" loading="lazy"><span>05 / At home</span></button><button type="button" class="photo-tile" data-photo="6" aria-label="Enlarge dog photo 6"><img src="images/Dog6.jpg" alt="A moment with Ashley’s dogs, photo 6" loading="lazy"><span>06 / At home</span></button><button type="button" class="photo-tile" data-photo="7" aria-label="Enlarge dog photo 7"><img src="images/Dog7.jpg" alt="A moment with Ashley’s dogs, photo 7" loading="lazy"><span>07 / At home</span></button></div></div></section>
+    <section class="personal-interests-section"><div class="container row2"><div class="life-heading"><div><h2>My dogs</h2></div><div class="photo-controls"><button type="button" id="photos-prev" aria-label="Previous photo">←</button><button type="button" id="photos-next" aria-label="Next photo">→</button></div></div><div class="photo-rail" tabindex="0" aria-label="Dog photos. Swipe or use arrow keys to explore."><button type="button" class="photo-tile" data-photo="1" aria-label="Enlarge dog photo 1"><img src="images/Dog1.jpg" alt="A moment with Ashley’s dogs, photo 1" loading="lazy"><span>01 / At home</span></button><button type="button" class="photo-tile" data-photo="2" aria-label="Enlarge dog photo 2"><img src="images/Dog2.jpg" alt="A moment with Ashley’s dogs, photo 2" loading="lazy"><span>02 / At home</span></button><button type="button" class="photo-tile" data-photo="3" aria-label="Enlarge dog photo 3"><img src="images/Dog3.jpg" alt="A moment with Ashley’s dogs, photo 3" loading="lazy"><span>03 / At home</span></button><button type="button" class="photo-tile" data-photo="4" aria-label="Enlarge dog photo 4"><img src="images/Dog4.jpg" alt="A moment with Ashley’s dogs, photo 4" loading="lazy"><span>04 / At home</span></button><button type="button" class="photo-tile" data-photo="5" aria-label="Enlarge dog photo 5"><img src="images/Dog5.jpg" alt="A moment with Ashley’s dogs, photo 5" loading="lazy"><span>05 / At home</span></button><button type="button" class="photo-tile" data-photo="6" aria-label="Enlarge dog photo 6"><img src="images/Dog6.jpg" alt="A moment with Ashley’s dogs, photo 6" loading="lazy"><span>06 / At home</span></button><button type="button" class="photo-tile" data-photo="7" aria-label="Enlarge dog photo 7"><img src="images/Dog7.jpg" alt="A moment with Ashley’s dogs, photo 7" loading="lazy"><span>07 / At home</span></button></div></div></section>
     <dialog id="photo-dialog"><button type="button" aria-label="Close photo" class="photo-close">×</button><img alt="Enlarged photo of Ashley’s dogs"></dialog>
     <!-- Contact Section -->
     <section id="contact" class="contact">
-        <div class="container">
+        <div class="container row2">
             <h2 class="section-title">Contact</h2>
+            <div class="contact-body">
             <p class="section-subtitle">I’m looking for software engineering and AI engineering internships — especially product-focused engineering, developer tools, and AI-enabled applications.</p>
 
             <div class="contact-links">
@@ -424,6 +439,7 @@
                     </div>
                     <span>Email</span>
                 </a>
+            </div>
             </div>
         </div>
     </section>

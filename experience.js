@@ -36,7 +36,7 @@
   });
   portrait?.addEventListener('blur',resetPose);
   if(!fine.matches && portrait){
-    document.querySelector('.avatar-stage .character-note').textContent='Tap to say hi.';
+    const tapNote=document.querySelector('.avatar-stage .character-note');if(tapNote)tapNote.textContent='Tap to say hi.';
     portrait.addEventListener('click',()=>{if(!reduced.matches){choosePose(poseIndex===5?-1:1,0);}});
   }
 
@@ -56,7 +56,7 @@
     note.querySelector('.note-index').textContent=`0${n+1}`;
     note.querySelector('h4').textContent=notes[n][0];
     note.querySelector('p').textContent=notes[n][1];
-    document.querySelector('.story-count').textContent=`0${n+1} / 03`;
+    const count=document.querySelector('.story-count');if(count)count.textContent=`0${n+1} / 03`;
     document.querySelectorAll('[data-step]').forEach(b=>{const active=Number(b.dataset.step)===n;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});
     story.dataset.step=String(n);
   }
