@@ -61,12 +61,12 @@
     story.dataset.step=String(n);
     document.querySelectorAll('[data-ad-step]').forEach(panel=>{panel.hidden=Number(panel.dataset.adStep)!==n;});
     frame.style.visibility=n===0?'visible':'hidden';
-    document.querySelector('.scroll-cue').textContent=n===0?'Selected real posts · Authors hidden ↓':'Houston Echo campaign · Scroll to explore ↓';
+    document.querySelector('.scroll-cue').textContent=n===0?'Selected real posts · Authors hidden':'Houston Echo campaign';
   }
   function renderStory(){
     if(!story)return;
     const r=story.getBoundingClientRect();
-    const progress=manualProgress??((innerWidth<768 || reduced.matches)?0:Math.max(0,Math.min(1,-r.top/Math.max(1,story.offsetHeight-innerHeight))));
+    const progress=manualProgress??0;
     setStep(Math.min(2,Math.floor(progress*3)));
     const frameWidth=innerWidth<768?768:1280;
     frame.style.width=`${frameWidth}px`;
@@ -74,7 +74,7 @@
     frame.style.transform=`scale(${scale})`;
     frame.style.height=`${viewport.clientHeight/scale}px`;
     const surface=document.querySelector('.story-browser');
-    surface.style.transform=reduced.matches?'none':`perspective(1400px) rotateX(${(1-Math.min(progress*4,1))*5}deg) scale(${.94+Math.min(progress*4,1)*.06})`;
+    surface.style.transform='none';
     if(frameReady){
       const doc=frame.contentDocument;
       const max=Math.max(0,doc.documentElement.scrollHeight-frame.clientHeight);
@@ -83,13 +83,11 @@
   }
   frame?.addEventListener('load',()=>{frameReady=true;renderStory();});
   let scrollFrame=0;
-  window.addEventListener('scroll',()=>{if(innerWidth>=768&&!reduced.matches)manualProgress=null;if(!scrollFrame)scrollFrame=requestAnimationFrame(()=>{scrollFrame=0;renderStory();});},{passive:true});
+  window.addEventListener('scroll',()=>{if(!scrollFrame)scrollFrame=requestAnimationFrame(()=>{scrollFrame=0;renderStory();});},{passive:true});
   window.addEventListener('resize',renderStory);
   document.querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',()=>{
     const p=(Number(b.dataset.step)+.1)/3;
-    if(reduced.matches || innerWidth<768){manualProgress=p;renderStory();return;}
-    const top=story.getBoundingClientRect().top+scrollY;
-    window.scrollTo({top:top+p*(story.offsetHeight-innerHeight),behavior:'smooth'});
+    manualProgress=p;renderStory();
   }));
   reduced.addEventListener('change',()=>{resetPose();renderStory();});
   renderStory();
