@@ -168,7 +168,8 @@ footer p{font-size:var(--fs-small)}
 #about .about-text{max-width:640px;margin:0!important;padding:0!important}
 #about .about-text p{margin:0 0 16px!important;padding:0!important;border:0!important;text-align:left!important}
 #about .about-text p:first-child{font-size:22px;line-height:1.45;font-weight:500;color:var(--text-primary);margin-bottom:24px!important}
-#about .location-info{margin:24px 0 0!important;padding:0!important;border:0!important;background:none!important}
+#about .location-info{margin:24px 0 0!important;padding:0!important;border:0!important;background:none!important;text-align:left!important}
+#about .location-info p{text-align:left!important}
 #about .location-info p{font-size:var(--fs-small)!important;font-weight:500;margin:0}
 
 /* Music */
@@ -209,3 +210,6 @@ footer p{font-size:var(--fs-small)}
 
 /* Project frames: only the hover lift animates, never border or padding */
 #work .projects-grid .project-card .project-link.real-project-preview{transition:transform .3s ease,box-shadow .3s ease!important}
+
+/* Music is hidden until the Apple Music Worker is redeployed */
+#music{display:none!important}
