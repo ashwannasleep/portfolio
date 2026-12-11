@@ -1,7 +1,5 @@
 /* Pawket featured product */
 .pawket-launch{scroll-margin-top:90px;margin-bottom:40px}
-.pawket-store{display:inline-flex!important;align-items:center;gap:10px;padding:7px 20px 7px 8px!important}
-.pawket-store img{border-radius:6px}
 .pawket-rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 24px;margin:0 -4px;scrollbar-width:thin}
 .pawket-rail figure{flex:0 0 clamp(190px,22vw,250px);scroll-snap-align:start;margin:0}
 .pawket-rail img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--border-color);box-shadow:0 25px 50px -36px #26302180}

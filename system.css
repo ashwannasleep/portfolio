@@ -1,0 +1,72 @@
+/* One shared type, button, radius and spacing system.
+   Loaded last so every section follows the same rules. */
+:root{
+  --fs-display:clamp(40px,4.4vw,52px); /* featured project headlines, under the hero name */
+  --fs-h2:clamp(28px,3vw,38px);        /* every section title */
+  --fs-h3:24px;                        /* project and card titles */
+  --fs-h4:16px;                        /* small item titles */
+  --fs-body:15px;
+  --fs-small:13px;
+  --fs-caption:12px;                   /* smallest readable text */
+  --fs-eyebrow:11px;
+  --radius:14px;                       /* images, cards, frames */
+  --radius-pill:999px;                 /* every button and chip */
+  --section-y:88px;
+}
+@media(max-width:767px){:root{--fs-display:40px;--fs-h3:22px;--section-y:60px}}
+
+/* Section titles: one size everywhere */
+.section-title,.work-intro .section-title,.music-caption h2,.life-heading h2,.certifications h2,.more-work-heading{
+  font-size:var(--fs-h2)!important;font-weight:500;letter-spacing:-.04em;line-height:1.12}
+
+/* Featured headlines */
+.launch-intro h3{font-size:var(--fs-display);font-weight:600;letter-spacing:-.055em;line-height:1.02}
+
+/* Card and item titles */
+.projects-grid .project-heading h4,.story-note h4{font-size:var(--fs-h3)!important;font-weight:500;letter-spacing:-.035em}
+.pawket-points h4,.cert-info h4,.now-playing h3{font-size:var(--fs-h4)!important;font-weight:500;letter-spacing:-.02em}
+
+/* Body text */
+.launch-intro p,.project-tagline,.pawket-points p,.story-note p,.echo-origin p,.life-heading p,#contact .section-subtitle,.work-intro>p{
+  font-size:var(--fs-body)!important;line-height:1.7}
+#about .about-text p{font-size:16px;line-height:1.8}
+#about .about-text p:first-child{font-size:20px;line-height:1.5}
+#about .location-info p{font-size:var(--fs-body)}
+.compact-writing a span,.lab-links,.compact-writing strong{font-size:var(--fs-small)}
+
+/* Small text: nothing under 12px except eyebrows */
+.cert-issuer,.cert-date,.now-playing p,#music-status,.listening-track small,.listening-track>span:first-child,.listening-track>span:last-child,
+.photo-tile>span,.photo-hint,.character-note,.pawket-rail figcaption,.scroll-cue,.story-count,.music-scrub,.echo-origin>span,
+.hero-proof li,.notification-text,.music-caption>a{font-size:var(--fs-caption)!important}
+.listening-track strong{font-size:var(--fs-small)}
+
+/* Eyebrows and chips */
+.eyebrow,.echo-eyebrow,.now-playing .eyebrow,.work-intro>.eyebrow{font-size:var(--fs-eyebrow)!important;font-weight:500;letter-spacing:.12em;text-transform:uppercase}
+.project-status,.new-badge{font-size:var(--fs-eyebrow)!important;letter-spacing:.06em}
+
+/* Buttons: pill shape, one text size */
+.hero-cta .btn,.launch-visit,#music-retry,.story-steps button,.photo-controls button,.monu-notification-link{border-radius:var(--radius-pill)!important}
+.hero-cta .btn{font-size:var(--fs-small)!important;font-weight:500}
+.hero-cta .btn-primary{padding:12px 22px!important}
+.launch-visit{font-size:var(--fs-small);font-weight:500;padding:11px 22px}
+.story-steps button{font-size:var(--fs-caption);padding:9px 16px}
+#music-retry{font-size:var(--fs-small);padding:9px 18px}
+.project-action-btn,.project-details-btn{font-size:var(--fs-small)!important;font-weight:500}
+
+/* Images, frames and cards: one radius */
+.story-browser,.pawket-rail img,.photo-tile img,.listening-player,.project-link,#photo-dialog img,.avatar-portrait{border-radius:var(--radius)!important}
+body.dark-mode .avatar-portrait{border-radius:0!important}
+
+/* Section spacing: same rhythm and divider for every section */
+#about,#music,.personal-interests-section,#contact{padding-top:var(--section-y)!important;padding-bottom:var(--section-y)!important}
+#work{padding-top:var(--section-y)!important}
+section.certifications{border-top:1px solid var(--border-color)}
+.certifications-section{padding:var(--section-y) 0!important}
+.work-intro{margin-bottom:40px}
+.projects-grid .project-card .project-status{font-size:var(--fs-eyebrow)!important;letter-spacing:.06em}
+.note-index{font-size:var(--fs-caption)}
+.contact-link span{font-size:var(--fs-body)}
+footer p{font-size:var(--fs-small)}
+
+/* Showcase screenshots: same height, top aligned */
+.pawket-rail img{aspect-ratio:640/867;object-fit:cover;object-position:top}

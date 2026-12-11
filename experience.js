@@ -59,9 +59,6 @@
     document.querySelector('.story-count').textContent=`0${n+1} / 03`;
     document.querySelectorAll('[data-step]').forEach(b=>{const active=Number(b.dataset.step)===n;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});
     story.dataset.step=String(n);
-    document.querySelectorAll('[data-ad-step]').forEach(panel=>{panel.hidden=Number(panel.dataset.adStep)!==n;});
-    frame.style.visibility=n===0?'visible':'hidden';
-    document.querySelector('.scroll-cue').textContent=n===0?'Selected real posts · Authors hidden':'Houston Echo campaign';
   }
   function renderStory(){
     if(!story)return;
