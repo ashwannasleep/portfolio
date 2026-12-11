@@ -45,17 +45,17 @@
   const viewport=document.querySelector('.snapshot-viewport');
   const note=document.querySelector('.story-note');
   const notes=[
-    ['One place.','Not ten group chats.','WeChat groups and RedNote have plenty of information. Finding it again is the hard part.'],
-    ['Find your neighborhood.','Skip the noise.','Browse Houston, Katy, Sugar Land, and more. Narrow the conversation to places that matter to you.'],
-    ['More context.','Clearer expectations.','Community rules and posting guides encourage useful details, transparent interests, and responsible sharing.']
+    ['One searchable feed','Local posts that used to be scattered across WeChat groups and RedNote, in one place.'],
+    ['Filter by neighborhood','Houston, Katy, Sugar Land and more, so people see posts near them.'],
+    ['Clear posting rules','Posting guides ask for useful details and disclosure of any business interest.']
   ];
   let currentStep=-1, frameReady=false, manualProgress=null;
   function setStep(n){
     if(n===currentStep)return;
     currentStep=n;
     note.querySelector('.note-index').textContent=`0${n+1}`;
-    note.querySelector('h4').replaceChildren(document.createTextNode(notes[n][0]),document.createElement('br'),document.createTextNode(notes[n][1]));
-    note.querySelector('p').textContent=notes[n][2];
+    note.querySelector('h4').textContent=notes[n][0];
+    note.querySelector('p').textContent=notes[n][1];
     document.querySelector('.story-count').textContent=`0${n+1} / 03`;
     document.querySelectorAll('[data-step]').forEach(b=>{const active=Number(b.dataset.step)===n;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});
     story.dataset.step=String(n);
